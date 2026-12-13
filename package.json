@@ -1,0 +1,1 @@
+{"description":"Validate Brazilian phone numbers and generate wa.me click-to-chat links in bulk.","engines":{"node":">=20"},"license":"MIT","main":"src/main.js","name":"whatsapp-link-generator-br","scripts":{"start":"node src/main.js","test":"node --test"},"type":"module","version":"0.1.0"}
