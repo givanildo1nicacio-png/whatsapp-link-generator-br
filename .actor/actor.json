@@ -1,0 +1,1 @@
+{"actorSpecification":1,"buildTag":"latest","description":"Validate and format Brazilian phone numbers (DDD + number) and generate ready-to-use wa.me click-to-chat links in bulk, with an optional personalized message.","environmentVariables":{},"input":"./input_schema.json","name":"whatsapp-link-generator-br","title":"WhatsApp Link Generator for Brazil","version":"0.1"}
