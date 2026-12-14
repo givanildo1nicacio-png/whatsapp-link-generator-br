@@ -1,0 +1,28 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "WhatsApp link results",
+  "description": "One result per input contact, with validation status and the generated wa.me click-to-chat link.",
+  "properties": {
+    "results": {
+      "type": "array",
+      "title": "Results",
+      "description": "List of results, one per input contact.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string", "title": "Name", "description": "Contact name from the input." },
+          "inputPhone": { "type": "string", "title": "Input phone", "description": "Phone number exactly as provided in the input." },
+          "valid": { "type": "boolean", "title": "Valid", "description": "Whether the phone number passed validation." },
+          "error": { "type": "string", "title": "Error", "description": "Validation error message, or null when valid." },
+          "phoneE164": { "type": "string", "title": "Phone (E.164)", "description": "Normalized phone number in E.164 format." },
+          "ddd": { "type": "string", "title": "DDD", "description": "Brazilian area code (DDD)." },
+          "phoneType": { "type": "string", "title": "Phone type", "description": "mobile or landline." },
+          "formattedPhone": { "type": "string", "title": "Formatted phone", "description": "Human-readable Brazilian format." },
+          "whatsappLink": { "type": "string", "title": "WhatsApp link", "description": "Ready-to-use wa.me click-to-chat link." },
+          "message": { "type": "string", "title": "Message", "description": "Personalized message included in the link, if any." }
+        }
+      }
+    }
+  }
+}
