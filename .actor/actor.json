@@ -7,47 +7,7 @@
   "input": "./input_schema.json",
   "name": "whatsapp-link-generator-br",
   "storages": {
-    "dataset": {
-      "actorSpecification": 1,
-      "fields": {
-        "type": "object",
-        "properties": {
-          "name": { "type": ["string", "null"], "title": "Name", "description": "Contact name from the input." },
-          "inputPhone": { "type": ["string", "null"], "title": "Input phone", "description": "Phone number exactly as provided in the input." },
-          "valid": { "type": "boolean", "title": "Valid", "description": "Whether the phone number passed validation." },
-          "error": { "type": ["string", "null"], "title": "Error", "description": "Validation error message, or null when valid." },
-          "phoneE164": { "type": ["string", "null"], "title": "Phone (E.164)", "description": "Normalized phone number in E.164 format, e.g. +5511987654321." },
-          "ddd": { "type": ["string", "null"], "title": "DDD", "description": "Brazilian area code (DDD)." },
-          "phoneType": { "type": ["string", "null"], "title": "Phone type", "description": "mobile or landline." },
-          "formattedPhone": { "type": ["string", "null"], "title": "Formatted phone", "description": "Human-readable Brazilian format, e.g. +55 (11) 98765-4321." },
-          "whatsappLink": { "type": ["string", "null"], "title": "WhatsApp link", "description": "Ready-to-use wa.me click-to-chat link." },
-          "message": { "type": ["string", "null"], "title": "Message", "description": "Personalized message included in the link, if any." }
-        }
-      },
-      "views": {
-        "overview": {
-          "title": "Overview",
-          "transformation": {
-            "fields": ["name", "inputPhone", "valid", "error", "phoneE164", "ddd", "phoneType", "formattedPhone", "whatsappLink", "message"]
-          },
-          "display": {
-            "component": "table",
-            "properties": {
-              "name": { "label": "Name", "format": "text" },
-              "inputPhone": { "label": "Input phone", "format": "text" },
-              "valid": { "label": "Valid", "format": "boolean" },
-              "error": { "label": "Error", "format": "text" },
-              "phoneE164": { "label": "Phone (E.164)", "format": "text" },
-              "ddd": { "label": "DDD", "format": "text" },
-              "phoneType": { "label": "Phone type", "format": "text" },
-              "formattedPhone": { "label": "Formatted phone", "format": "text" },
-              "whatsappLink": { "label": "WhatsApp link", "format": "link" },
-              "message": { "label": "Message", "format": "text" }
-            }
-          }
-        }
-      }
-    }
+    "dataset": "./dataset_schema.json"
   },
   "title": "WhatsApp Link Generator for Brazil",
   "version": "0.0"
