@@ -6,6 +6,7 @@
   "environmentVariables": {},
   "input": "./input_schema.json",
   "name": "whatsapp-link-generator-br",
+  "output": "./output_schema.json",
   "storages": {
     "dataset": "./dataset_schema.json"
   },
