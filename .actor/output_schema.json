@@ -4,9 +4,9 @@
   "description": "One result per input contact, with validation status and the generated wa.me click-to-chat link.",
   "properties": {
     "results": {
-      "type": "array",
+      "type": "string",
       "title": "Results",
-      "description": "List of results, one per input contact, with name, inputPhone, valid, error, phoneE164, ddd, phoneType, formattedPhone, whatsappLink and message fields.",
+      "description": "Link to the list of results, one per input contact, with name, inputPhone, valid, error, phoneE164, ddd, phoneType, formattedPhone, whatsappLink and message fields.",
       "template": "{{links.apiDefaultDatasetUrl}}/items"
     }
   }
